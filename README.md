@@ -6,23 +6,8 @@ VroomGo is a modern car rental web application designed to transform the vehicle
 
 <img src="/preview.png" >
 
-[App]() | [Dashboard](https://vroomgo-dashboard.vercel.app/) | [Postman]()
+ [Dashboard](https://vroomgo-dashboard.vercel.app/) 
 
-# Requirements
-- [Install Node On Your Device](https://nodejs.org/)
-- [Install Android Studio](https://developer.android.com/studio)
-# How to Run
-
-```shell
-git clone https://github.com/masum184e/vroomgo.git
-
-# Dashboard & API
-cd dashboard
-npm install
-npm run dev
-```
-
-To run the mobile app, open the `mobile-app` directory with `Android Studio` and hit run icon.
 
 # Features
 
